@@ -1,0 +1,56 @@
+1. SPENDING BY CATEGORY
+| Category      | 3 months ago | 2 months ago | Last month | Total        |
+|------------   |------------- |--------------|------------|------------  |
+| Housing       |   2205.40    | 2212.10      | 2198.60    | 6616.10      |
+| Food          |   756.95     | 847.60       | 760.60     | 2365.15      |
+| Transport     |   164.40     | 208.80       | 164.40     | 537.60       |
+| Subscriptions |   165.97     | 165.97       | 198.96     | 530.90       |
+| Leisure       |   46.00      | 342.90       | 0.00       | 388.90       |
+| Insurance     |   134.00     | 134.00       | 134.00     | 402.00       |
+| Other         |   23.80      | 0.00         | 157.90     | 181.70       |
+| **Total**     |   3496.52    | 3911.37      | 3614.46    | **11022.35** |
+
+Classification note: income transfers were excluded because this section measures spending. Restaurant and school canteen transactions are classified as Food. School supplies, pharmacy and moving boxes are classified as Other.
+
+2. ANOMALIES
+| Date                  | Label                | Amount (€)          | Problem                                                  |
+|-----------------------|----------------------|---------------------|----------------------------------------------------------|
+| 3 months ago – Day 12 | STREAMGALAXY         | 12.99 (two charges) | Two identical charges appear on the same day; possible duplicate payment. Check the provider invoice. |
+| 2 months ago – Day 12 | STREAMGALAXY         | 12.99 (two charges) | The same subscription is charged twice on the same day again; possible repeated duplicate. |
+| 2 months ago – Day 14 | HYPERION SUPERMARKET | 132.40 (two charges)| Two identical supermarket payments appear on the same day; compare receipts to confirm whether one was duplicated.|
+| Last month – Day 12   | STREAMGALAXY         | 15.99 and 12.99     | Two charges appear on the same day, and one is higher than the usual 12.99 charge; check for a duplicate or plan-price change. |
+
+These are suspicious or unusual entries, not confirmed fraud. The CSV does not include receipts or transaction IDs, so the account holder should verify them with the merchant or bank.
+
+3. SAVINGS
+| Saving                                            | Calculation             | Gain over a year (€) |
+|---------------------------------------------------|-------------------------|----------------------|
+| Move to the cheaper Magrathea rent                | (2,050 - 1,650) x 12    | 4,800.00             |
+| Cancel Light City residence parking after moving  | 60 x 12                 | 720.00               |
+| Cancel the Light City transport pass after moving | 96 x 12                 | 1,152.00             |
+| **Total potential gross saving**                  | **4,800 + 720 + 1,152** | **6,672.00**         |
+
+These are gross savings before any replacement parking or transport costs in Magrathea. The transport pass and parking should only be cancelled once suitable alternatives are confirmed.
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item          | Monthly amount (€) | Comment |
+|-------------- |-------------------:|-----------------------------------------------------------------------------------------|
+| Rent          | 1650.00            | New Magrathea rent; charges included.                                                   |
+| Electricity   | 95.37              | Estimated using the three-month average; confirm Magrathea rates.                       |
+| Food          | 788.38             | Three-month average, including supermarket, market, restaurant and school canteen spending.                                                                                                                      |
+| Transport     | 83.20              | Fuel average only; excludes the Light City transport pass. New local fares are unknown. |
+| Subscriptions | 137.97             | Keeps broadband, Plan X2, one StreamGalaxy charge, Babel Music and Galactic Prime; cancels Light City fitness club. Confirm service availability and duplicate refunds.                                                   |
+| Insurance     | 134.00             | Assumes all three current insurance payments continue.                                  |
+| Leisure       | 129.63             | Three-month average; actual spending varies by month.                                   |
+| Other         | 13.07              | Recurring pharmacy average only; excludes one-off school supplies and moving boxes.     |
+| **Total**     | **3031.62**        | **Estimated monthly budget; subject to the assumptions below.**                         |
+
+Budget assumptions:
+- Rent is fixed at 1,650 per month, including charges, as stated in the exercise.
+- Electricity is estimated from the average of the three recorded months; actual Magrathea costs may differ.
+- Food and leisure use the three-month averages.
+- Transport includes the historical fuel average only. The Light City transport pass is removed; Magrathea public transport costs are not provided in the CSV and must be added when known.
+- Subscriptions retain broadband, Plan X2, one StreamGalaxy charge at 12.99, Babel Music and Galactic Prime at 29.99. The Light City fitness club is removed. Check that providers operate on Magrathea and resolve the duplicate/price discrepancy before relying on these amounts.
+- Insurance is assumed to continue at the current total of 134 per month.
+- Other includes the average pharmacy spending only. School supplies and moving boxes are treated as non-monthly/one-off expenses.
+- The forecast total is an estimate, not a confirmed bill total. It excludes any new Magrathea transport charges or other costs not present in the statements.

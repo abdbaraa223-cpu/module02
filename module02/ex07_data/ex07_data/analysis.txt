@@ -1,0 +1,34 @@
+CLEANING DONE
+- Duplicates removed: 7 (ids 1062, 1063, 1064, 1065, 1066, 1067, 1068). File went from 68 rows to 61 unique clients.
+  A row was removed only after checking that name (once trimmed and in the right case) + planet + last order date + revenue + status + email were identical to an older row:
+  1062 = 1040 Lights Celestial, 1063 = 1028 Bazaar Comet, 1064 = 1056 Boutique Stellar, 1065 = 1045 Lights Arcturus, 1066 = 1016 Gallery Sirius, 1067 = 1008 Lights Orion, 1068 = 1039 Workshop Vega.
+  The older id (lowest) is kept. Only difference found: 1039 had no email while its duplicate 1068 had one (workshop.vega@mail.gal), so the email was copied into 1039 before deleting 1068.
+- False duplicate KEPT: House Stellar exists twice (1001 on Betelgeuse V, revenue 7,061.63; 1061 on Han Wavel, revenue 7,420.00). Different planet, revenue and email: two different clients, 2 rows kept.
+- Names: extra spaces removed (e.g. " Studio of the North "), capitalisation harmonised (LIGHTS ORION -> Lights Orion).
+- Planets standardised to 6 names: Betelgeuse V (Bételgeuse V / betelgeuse 5 / BETELGEUSE V...), Ursa Minor Beta (Ursa Minor β / UMB / ursa minor beta), Magrathea (MAGRATHEA / magrathéa), Santraginus V (santraginus 5), Vogsphere (Vogsphère / vogsphere), Han Wavel (han wavel / Han-Wavel).
+- Dates: 4 formats (12.10.17, 19/05/7418, November 04, 7417, 7418-09-06...) converted to YYYY-MM-DD. Two-digit years 16/17/18 read as 7416/7417/7418; numeric dates are day/month/year (checked with the duplicates: 04/01/7418 = 7418-01-04).
+- Amounts: "EUR 7420", "52 794,26 €", "19 623.58" -> plain numbers with a dot (e.g. 52794.26).
+- Empty revenue: 8 clients had no amount; all of them have a last order before 7418, so revenue_last_year was set to 0.00.
+- Statuses: ACTIVE / Active / actif / yes -> active; INACTIVE / Inactive / inactif / no -> inactive.
+- Emails: lower case, kept empty when missing (not invented).
+- Check: revenue_last_year total = 1,059,764.79 €; 49 active + 12 inactive = 61 clients.
+
+ACTIVE CLIENTS TO FOLLOW UP
+(active clients with no order at all since 7418-01-01: 10 clients)
+| id | Client | Planet |
+|----|--------|--------|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique of the North | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+1. Protect the 5 biggest clients first. Decor Arcturus (83,963.23 €), Lights Orion (80,896.51 €), Lights Arcturus (80,642.40 €), Bazaar Eclipse (74,358.10 €) and Decor Zenith (73,084.88 €) bring 392,945.12 €, i.e. 37.1% of the 7418 revenue (1,059,764.79 €). Just 20 clients out of 61 make 81% of the revenue. Marek should keep a personal contact with them during the move (visit or call before the move, a named contact after it).
+2. Call the 10 dormant active clients and check the "inactive" ones. The 10 clients listed above are marked active but have not ordered at all in 7418 (7418 revenue: 0 €; last orders in 7416 or 7417), while the other 39 active clients that ordered averaged 23,406.19 € each in 7418: reactivating even a few is cheap revenue. In the other direction, 10 clients marked "inactive" did order in 7418 (146,923.53 € in total, e.g. Decor Orion 46,638.44 €): their status must be checked before anyone stops serving them.
+3. Concentrate sales effort on Vogsphere and Santraginus V, and prepare Magrathea. Those 2 planets have only 15 clients but 490,826.57 € (46.3% of revenue), about 31,000 to 35,000 € per client, against 8,285.51 € per client on Han Wavel (10 clients, 7.8% of revenue). Magrathea already has 6 clients and 105,850.48 € (10.0%): with the headquarters moving there, it is the planet where Lumio can grow fastest.
